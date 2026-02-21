@@ -1,0 +1,45 @@
+mt5:
+  login: 0          # MT5アカウント番号
+  password: ""      # MT5パスワード
+  server: ""        # ブローカーのサーバー名
+  timeout: 10000
+
+instrument:
+  symbol: "XAUUSD"
+  price_precision: 2
+  size_precision: 2
+  price_increment: "0.01"
+  size_increment: "0.01"
+
+periods:
+  edge_discovery:
+    start: "2026-02-17"
+    end: "2026-02-18"
+  backtest:
+    start: "2026-02-19"
+    end: "2026-02-19"
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  catalog_dir: "catalog"
+
+backtest:
+  venue_name: "SIM"
+  oms_type: "HEDGING"
+  account_type: "MARGIN"
+  base_currency: "USD"
+  starting_balance: "100_000 USD"
+  fill_model:
+    prob_fill_on_limit: 0.2
+    prob_fill_on_stop: 0.95
+    prob_slippage: 0.3
+    random_seed: 42
+
+live:
+  max_lot_size: 1.0
+  default_lot_size: 0.1
+  max_spread_points: 50
+  stop_loss_points: 500
+  take_profit_points: 1000
+  magic_number: 20250105

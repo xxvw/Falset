@@ -1,0 +1,13 @@
+nautilus_trader
+MetaTrader5
+pandas
+numpy
+polars
+pyarrow
+scikit-learn
+lightgbm
+statsmodels
+plotly
+matplotlib
+jupyterlab
+pyyaml
